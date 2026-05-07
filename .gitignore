@@ -1,0 +1,24 @@
+# Build outputs
+*.exe
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.pdb
+*.ilk
+
+# Local build directories
+build/
+cmake-build-*/
+
+# Local market-data files
+data/
+*.mbo.json
+*.ndjson
+
+# Editor and OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
